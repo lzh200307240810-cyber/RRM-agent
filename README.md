@@ -1,0 +1,3 @@
+Updating soon......
+This event is used for Radar_related algorithm processing. You can train the RRM (Radar Resource Management) model to complete the ranging with tasks of different priorites. You can also train the tracking RL algorithm in order to simulate a Radar tracking the target.
+we introduce 2 notebook files to show how to get on with the tracking algorithm and RRM algorithm.
